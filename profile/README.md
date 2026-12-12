@@ -2,8 +2,6 @@
 
 We build enterprise portals and web applications for large organizations.
 
-**Clients:** Porsche, Allianz, Munich Re  
-
 ---
 
 ## Technologies
